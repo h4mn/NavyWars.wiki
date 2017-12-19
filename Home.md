@@ -9,14 +9,14 @@ O que começou com um simples trabalho acadêmico agora é usado para aprendizad
 Índice de itens a serem planejados:
 
 1. Planejar a Interface de Usuário (UI):
-* * Tamanho da Tela;
-* Animação da Tela de Abertura;
-* Menus;
-* HUDs (Pontuação e status in-game);
+ * Tamanho da Tela;
+ * Animação da Tela de Abertura;
+ * Menus;
+ * HUDs (Pontuação e status in-game);
 2. Módulo Multiplayer:
-* Configuração e comunicação de terminais;
-* Protocolo para comunicação;
-* Gerenciamento de troca de mensagens entre terminais;
+ * Configuração e comunicação de terminais;
+ * Protocolo para comunicação;
+ * Gerenciamento de troca de mensagens entre terminais;
 3. Power-ups;
 4. Portabilidade entre sistemas operacionais;
 
