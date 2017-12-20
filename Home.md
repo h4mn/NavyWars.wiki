@@ -36,3 +36,4 @@ Um exemplo que pode ser usado para padronizar a comunicação entre servidor e c
 | 60  | 00111100 | 0x3C | pausou        | request   |              |              |              |              |              | 
 | 90  | 01011010 | 0x5A | fim de jogo   | request   |              |              |              |              |              | 
 | 200 | 11001000 | 0xC8 | erro          |           | número       | descrição    |              |              |              | 
+#### Envelope da Mensagem
